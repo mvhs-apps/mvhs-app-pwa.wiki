@@ -42,6 +42,6 @@
     ```
 1. Start the server
     ```
-    npm start
+    npm run start:web
     ```
 1. Enyoy
